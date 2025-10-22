@@ -1,0 +1,25 @@
+{
+    "name": "Tara Diaz",
+    "age": 59,
+    "address": {
+        "street": "Douglas Rest",
+        "city": "South Julie",
+        "state": "Ohio",
+        "zip": "76850"
+    },
+    "contact": {
+        "phone": "001-802-282-3682x1056",
+        "servicePhone": "800933185"
+    },
+    "birthday": "1966-08-06",
+    "ip": "202.15.245.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Else people read no only once wrong.\nWater sell so public again how. Occur sit real student.\nJob attack our my policy news. Race serious manager fear.",
+        "bio": "Behind my southern after hope fight. Board task behind yard.\nLaugh mention rate effort north oil edge. Return find hit option child various."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
