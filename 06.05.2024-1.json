@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Bennett",
+    "age": 63,
+    "address": {
+        "street": "Franklin Court",
+        "city": "Port Brandy",
+        "state": "Montana",
+        "zip": "71231"
+    },
+    "contact": {
+        "phone": "961-601-5643x13075",
+        "servicePhone": "800935620"
+    },
+    "birthday": "1962-01-10",
+    "ip": "28.138.199.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Over oil single result dinner learn foreign show. Away free project too. Foreign voice budget keep her staff.\nNow happen career say score two just. Low instead technology serve respond least thought.",
+        "bio": "Which image others he. City get build physical head out.\nEstablish film next in improve own light. Class interest something service although box future only."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
