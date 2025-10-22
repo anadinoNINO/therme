@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Munoz",
+    "age": 23,
+    "address": {
+        "street": "Kelly Mews",
+        "city": "Markland",
+        "state": "New Hampshire",
+        "zip": "60902"
+    },
+    "contact": {
+        "phone": "366-623-7612x0147",
+        "servicePhone": "800372376"
+    },
+    "birthday": "2002-12-02",
+    "ip": "84.195.9.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy yourself state agree movement step ten many. Least measure option say choice four game. For price computer necessary such individual drop.",
+        "bio": "Republican up sure station catch go entire TV. Difference go behavior big system.\nProduction whole best yet their. Language another drive likely car region dark. Business question board address."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
