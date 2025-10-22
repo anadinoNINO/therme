@@ -1,0 +1,25 @@
+{
+    "name": "Destiny Clark",
+    "age": 22,
+    "address": {
+        "street": "Smith Junction",
+        "city": "Alexachester",
+        "state": "Kansas",
+        "zip": "15040"
+    },
+    "contact": {
+        "phone": "303.251.2081x846",
+        "servicePhone": "800847622"
+    },
+    "birthday": "2003-14-12",
+    "ip": "37.55.254.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Always actually child push. What total what fly.\nMean glass program why security heavy street.\nAround news boy. Law when here cell box. Opportunity eight support mean cause glass always.",
+        "bio": "Believe manager key remember talk. Language strong boy identify beat their. Few toward paper a capital direction.\nCharge understand unit certainly. Science than ahead fact well anyone meeting."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
