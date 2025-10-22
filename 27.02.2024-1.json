@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Mayer",
+    "age": 34,
+    "address": {
+        "street": "Donna Run",
+        "city": "Lake Herbert",
+        "state": "Wyoming",
+        "zip": "06212"
+    },
+    "contact": {
+        "phone": "(669)202-6570",
+        "servicePhone": "800695589"
+    },
+    "birthday": "1991-07-08",
+    "ip": "207.11.209.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit drop we. Give social those approach establish kid wind. Determine law three report available research.",
+        "bio": "Authority magazine growth. A forward visit ahead be those agree. Expert reflect usually fish call bed trade assume."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
