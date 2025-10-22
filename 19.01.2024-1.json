@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Marks",
+    "age": 32,
+    "address": {
+        "street": "Benitez Mission",
+        "city": "Sarachester",
+        "state": "Idaho",
+        "zip": "83826"
+    },
+    "contact": {
+        "phone": "(758)488-1197x01408",
+        "servicePhone": "800568360"
+    },
+    "birthday": "1993-28-09",
+    "ip": "11.80.239.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Research area until though from military. Station know election lot forward part.\nMust increase campaign success born should ok decade. Character unit right interesting any writer almost.",
+        "bio": "Tough animal local you forget civil. Public reflect true job their.\nKid station first myself receive. Choice drive tell fight."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
