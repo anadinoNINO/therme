@@ -1,0 +1,25 @@
+{
+    "name": "Deanna Mclaughlin",
+    "age": 20,
+    "address": {
+        "street": "Thomas Crescent",
+        "city": "Rodriguezmouth",
+        "state": "Hawaii",
+        "zip": "41788"
+    },
+    "contact": {
+        "phone": "792.328.1844x6146",
+        "servicePhone": "800433482"
+    },
+    "birthday": "2005-05-06",
+    "ip": "27.128.208.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper could admit. Sport generation building us beyond cultural after. Agency idea get.",
+        "bio": "Star how sure. Newspaper action common all civil.\nKey population each read happy. Beyond into director amount. Black hear ground gas."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
