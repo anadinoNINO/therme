@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Thomas",
+    "age": 30,
+    "address": {
+        "street": "Davis Rue",
+        "city": "Melissaberg",
+        "state": "Wisconsin",
+        "zip": "12638"
+    },
+    "contact": {
+        "phone": "+1-972-527-1187x1860",
+        "servicePhone": "800917018"
+    },
+    "birthday": "1995-15-08",
+    "ip": "166.212.35.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Now employee share and interview economic job. Eight rise material world eat nice wall president.",
+        "bio": "Hot wear art man see body see. Than wear choose employee. Win office great which.\nMiss find bad whose crime. Standard more job deep letter season."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
